@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Student Task Manager</h1>
+            <p>Organize your studies, one task at a time!</p>
+        </header>
+
+       <section class="stats">
+
+    <div class="stat-card total-card">
+        <div class="stat-icon">📋</div>
+        <h2 id="totalTasks">0</h2>
+        <p>Total Tasks</p>
+    </div>
+
+    <div class="stat-card completed-card">
+        <div class="stat-icon">✅</div>
+        <h2 id="completedTasks">0</h2>
+        <p>Completed Tasks</p>
+    </div>
+
+    <div class="stat-card pending-card">
+        <div class="stat-icon">⏳</div>
+        <h2 id="pendingTasks">0</h2>
+        <p>Pending Tasks</p>
+    </div>
+
+</section>
+
+        <section class="task-section">
+            <h2>My Tasks</h2>
+
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter your task..."
+                    required
+                >
+                <button type="submit">Add Task</button>
+            </form>
+
+            <div class="filters">
+                <button data-filter="all" class="active">All</button>
+                <button data-filter="pending">Pending</button>
+                <button data-filter="completed">Completed</button>
+            </div>
+
+            <ul id="taskList"></ul>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
